@@ -1,0 +1,14 @@
+1.Understanding Version Control: Solving the Pendrive Issue-
+
+https://git-for-begginers.hashnode.dev/understanding-version-control-solving-the-pendrive-issue
+
+
+2.Understanding Git: A Deep Dive into the .git Folder and Its Functions -
+
+https://git-for-begginers.hashnode.dev/understanding-git-a-deep-dive-into-the-git-folder-and-its-functions
+
+
+
+3. Learn the Basics: Essential Git Commands for Newbies
+
+https://git-for-begginers.hashnode.dev/learn-the-basics-essential-git-commands-for-newbies

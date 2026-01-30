@@ -1,0 +1,14 @@
+1. HTML Tags and Elements
+
+https://understanding-html-tags-and-elements.hashnode.dev/html-tags-and-elements
+
+2.  Mastering CSS Selectors: How to Precisely Target HTML Elements
+
+https://css-selectors-101.hashnode.dev/mastering-css-selectors-how-to-precisely-target-html-elements
+
+3. Speed Up Your HTML: A Beginner’s Guide to Using Emmet
+
+https://emmet-in-html.hashnode.dev/speed-up-your-html-a-beginners-guide-to-using-emmet
+
+4. Curl understanding
+ https://curl-understanding.hashnode.dev/curl-understanding

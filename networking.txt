@@ -1,0 +1,19 @@
+
+4.Understanding Network Devices: How the Internet Reaches You
+
+https://understaing-network.hashnode.dev/understanding-network-devices-how-the-internet-reaches-you
+
+
+5 .Understanding TCP: Explaining the 3-Way Handshake and Reliable Communication
+
+https://tcp-working.hashnode.dev/understanding-tcp-explaining-the-3-way-handshake-and-reliable-communication
+
+
+6. How Browsers Work: An Easy-to-Follow Guide for Newbies
+
+https://how-browser-works.hashnode.dev/how-browsers-work-an-easy-to-follow-guide-for-newbies
+
+
+7. TCP vs UDP
+
+https://tcp-vs-udp-beginer-buid.hashnode.dev/tcp-vs-udp
