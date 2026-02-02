@@ -1,19 +1,26 @@
 
-4.Understanding Network Devices: How the Internet Reaches You
+1.Understanding Network Devices: How the Internet Reaches You
 
 https://understaing-network.hashnode.dev/understanding-network-devices-how-the-internet-reaches-you
 
 
-5 .Understanding TCP: Explaining the 3-Way Handshake and Reliable Communication
+2 .Understanding TCP: Explaining the 3-Way Handshake and Reliable Communication
 
 https://tcp-working.hashnode.dev/understanding-tcp-explaining-the-3-way-handshake-and-reliable-communication
 
 
-6. How Browsers Work: An Easy-to-Follow Guide for Newbies
+3. How Browsers Work: An Easy-to-Follow Guide for Newbies
 
 https://how-browser-works.hashnode.dev/how-browsers-work-an-easy-to-follow-guide-for-newbies
 
 
-7. TCP vs UDP
+4. TCP vs UDP
 
 https://tcp-vs-udp-beginer-buid.hashnode.dev/tcp-vs-udp
+
+
+5. Understanding Different Types of DNS Records
+https://dns-record-understanding.hashnode.dev/understanding-different-types-of-dns-records
+
+6. A Simple Guide to DNS Resolution Process
+https://dns-resolver-working.hashnode.dev/a-simple-guide-to-dns-resolution-process
